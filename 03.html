@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      body {
+        height: 100vh;
+        background-image: linear-gradient(to top, #30cfd0 0%, #330867 100%);
+      }
+      .hover_wrap {
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+      figure {
+        width: 400px;
+        margin: 10px;
+        background: white;
+        position: relative;
+        overflow: hidden;
+      }
+      figure img {
+        width: 100%;
+        display: block;
+      }
+      figcaption {
+        width: 150px;
+        height: 150px;
+        border-radius: 50%;
+        background: #000;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        color: white;
+        position: absolute;
+      }
+      .hover1 figcaption {
+        transform: translate(-50%, -50%) rotate(0deg);
+        left: 120%;
+        top: 50%;
+        transition: all 0.5s ease-in-out;
+        /* opacity: 0; */
+      }
+      .hover2 figcaption {
+        transform: translate(-50%, -50%) rotate(0deg);
+        left: -20%;
+        top: 50%;
+        transition: all 0.5s ease-in-out;
+        /* opacity: 0; */
+      }
+      figure:hover figcaption {
+        left: 50%;
+        top: 50%;
+        transform: translate(-50%, -50%) rotate(360deg);
+        opacity: 1;
+      }
+      figure img {
+        transition: all 0.5s ease-in-out;
+      }
+      figure:hover img {
+        opacity: 0.4;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="hover_wrap">
+      <figure class="hover1">
+        <img
+          src="https://raw.githubusercontent.com/drr99/Dessert/refs/heads/main/img/cake_choco.png"
+          alt=""
+        />
+        <figcaption>Mouse HOVER</figcaption>
+      </figure>
+      <figure class="hover2">
+        <img
+          src="https://raw.githubusercontent.com/drr99/Dessert/refs/heads/main/img/cake_choco.png"
+          alt=""
+        />
+        <figcaption>Mouse HOVER</figcaption>
+      </figure>
+    </div>
+  </body>
+</html>
